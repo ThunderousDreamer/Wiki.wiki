@@ -2,10 +2,12 @@
 
 If the block your wallet is on does not match the block the blockchain explorer is on, your wallet is most likely on the wrong chain. To remediate this issue you will need to re-sync your wallet. Follow the steps below to do so:
 
+
 #### `datadir` location
   - Windows: `%appdata%\B3-CoinV2\`
   - Mac: `~/Library/Application Support/B3-CoinV2`
   - Linux: `~/.B3-CoinV2/`
+
 
 1. Create a backup of your wallet. Make a copy of $datadir\wallet.dat and store it in a safe location
 2. Close your wallet
